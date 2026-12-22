@@ -61,6 +61,7 @@ These are the tools that matter most for the Preyas roadmap:
 
 ## Chat interfaces and gateways
 
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed Go (Kratos) + React self-hosted AI API gateway / token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [Open WebUI](https://github.com/open-webui/open-webui) - self-hosted chat interface for local and API models.
 - [LiteLLM](https://github.com/BerriAI/litellm) - unified gateway across model providers.
 
